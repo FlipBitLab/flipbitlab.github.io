@@ -7,15 +7,17 @@
 </head>
 <body><main>
 <h1>Privacy policy for Inkognito Notes</h1>
-<p class="soft">Android app <code>com.flipbitlab.inkognito.notes</code>, by FlipBitLab. Last updated 31 December 2026.</p>
+<p class="soft">Android app <code>com.flipbitlab.inkognito.notes</code>, by FlipBitLab. Last updated 1 January 2027.</p>
 <p><strong>In short: FlipBitLab does not collect, receive or share your notes or any other personal data through this app.</strong></p>
 
 <h2>What the app stores</h2>
-<p>The app stores what you write (notes, checklists and labels), the images, drawings and voice notes you add and your settings, such as the theme. This stays on your phone. The app has no internet permission, so it cannot send it anywhere. It only sees the images you paste, pick or share with it from another app, and stores them without details such as where a photo was taken. A voice message you share with it from another app is stored as it is. If you bring notes over from Google Keep, the app reads the file you choose on your phone. It does not connect to Google.</p>
+<p>The app stores what you write (notes, checklists and labels), the images, drawings and voice notes you add, the places and days you give to notes and checklist lines, and your settings, such as the theme. This stays on your phone. The app never sends it anywhere by itself. You control when it goes online: only when you tap to download the thumbnail of a link or to search online for a place, never by itself, see below. Versions before 1.23 have no internet permission at all. It only sees the images you paste, pick or share with it from another app, and stores them without details such as where a photo was taken. A voice message you share with it from another app is stored as it is. If you bring notes over from Google Keep, the app reads the file you choose on your phone. It does not connect to Google.</p>
+<p>The app does not ask for or read the location of your phone. You choose a place yourself, by its name, by its coordinates or on the map. The map and the list of cities are part of the app, so looking for a city there sends nothing.</p>
+
 <p>The app only uses the microphone while you record a voice note. The sound is stored in the note, encrypted like the rest. The app does not send your recordings anywhere.</p>
 
 <h2>How your notes are protected</h2>
-<p>Your notes, images, voice notes and labels are kept in an encrypted database. Its key is protected by your phone's Android Keystore. Your settings contain no note text and are not encrypted by the app.</p>
+<p>Your notes, images, voice notes, labels and places are kept in an encrypted database. Its key is protected by your phone's Android Keystore. Your settings contain no note text and are not encrypted by the app.</p>
 <p>If you turn on the app lock or lock a single note, Android asks for your fingerprint, face or screen lock. The app only learns whether that worked. It never sees your fingerprint, face or PIN. Locking a note hides what is in it inside the app. A backup contains your locked notes too, so anyone who can open the file, see below, can read them.</p>
 <p>If you set a reminder, your phone shows a notification with the title of the note, or its first line if it has no title. For a locked note that is only the title. If the app lock is on, the notification does not say what the note is about. Reminders are handled on your phone and need no internet.</p>
 <p>If you add a widget, your home screen shows the titles and labels of your notes, or the note you chose. Anyone who can see your home screen can read them. A locked note only shows its title there. If the app lock is on, the widgets show none of your notes.</p>
@@ -27,7 +29,10 @@
 <li><strong>Copying the database encryption key</strong> saves that key to a file in the place you pick, locked with a password of its own. You need it to restore a backup on another phone. The app does not keep the password of this file.</li>
 <li><strong>Automatic backup</strong> is off unless you turn it on. It updates one backup file, in the place you pick, as often as you choose, if you use the app. The name of that file shows how often it is updated and the date of the last backup. Turning it off deletes neither the backup file nor the stored password.</li>
 <li><strong>Sharing a note</strong> gives a readable copy to the app you choose. To share a note as a PDF, the app first makes that file in its own private storage, not encrypted. Other apps cannot open it there, except the one you choose. It is deleted the first time the app starts, or you share another PDF, more than an hour later. <strong>Saving a note as a PDF</strong> makes a file that is not encrypted in the place you pick.</li>
+<li><strong>Copying an image</strong> puts it on the clipboard of your phone, so that you can paste it in a note or in another app. The app where you paste it gets a readable copy. Your phone may show a small preview of what you copied, and some keyboards keep what was copied.</li>
 <li><strong>Tapping a link</strong> in a note passes that web address, email address or phone number to the app that opens it, such as your browser. The app finds links on your phone, without internet access.</li>
+<li><strong>Downloading the thumbnail of a link</strong> only happens when you tap a web address and then Download thumbnail. The app then asks that website for the page, and for the picture the page names, which can be on another server. As with a browser, those servers see your internet address and what was asked for. The app sends them no notes, no cookies and not which phone you have. The picture and the title of the page are stored in your note, encrypted like the rest, and are not downloaded again by themselves.</li>
+<li><strong>Searching online for a place</strong> only happens when you tap Search online. The app then sends the words in the search field to photon.komoot.io, a search service by komoot that uses OpenStreetMap. As with a browser, that service sees your internet address and those words. The app sends it no notes, no cookies and not which phone you have. What komoot does with them is in <a href="https://www.komoot.com/privacy">its own privacy policy</a>.</li>
 </ul>
 <p>What happens to those copies depends on the app or service you chose and its own privacy policy.</p>
 
